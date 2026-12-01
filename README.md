@@ -13,3 +13,4 @@ Labels:
 - `agent:auto` - when added together with `agent:todo`, a reviewer agent reviews the PR, approves it and merges it automatically once CI is green.
 
 Cross-repo changes are delegated by opening `agent:todo` issues in the other repo.
+Hello, world!
